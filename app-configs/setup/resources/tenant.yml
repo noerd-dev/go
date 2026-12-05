@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../resources/schemas/resource.schema.json
+plural: tenants
+label: tenant
+model: Noerd\Models\Tenant
+operations:
+  - list
+  - get
+  - update
+tenantColumn: null
+ownsModel: false
+screens:
+  list: 'noerd::tenants-list'
+  detail: 'noerd::tenant-detail'
+fields:
+  name:
+    type: string
+    required: true
+    searchable: true
+    sortable: true
+    min: 3
+    max: 255
+php:
+  logic: Noerd\Resources\Core\TenantResource

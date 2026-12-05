@@ -1,0 +1,24 @@
+- title: Setup
+  name: setup
+  route: noerd.setup
+  blockMenus:
+    - title: Administration
+      navigations:
+        - title: Tenants
+          route: noerd.tenants
+          heroicon: building-office
+          config: noerd.tenants.multiple
+        - title: Apps
+          route: noerd.tenant-apps
+          heroicon: squares-2x2
+        - title: Users
+          route: noerd.users
+          heroicon: users
+        - title: Languages
+          route: noerd.setup-languages
+          heroicon: language
+        - title: System Settings
+          route: noerd.system-settings
+          heroicon: cog-6-tooth
+    - title: Data Management
+      dynamic: setup-collections

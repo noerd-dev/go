@@ -1,0 +1,28 @@
+title: Languages
+defaultSort:
+  field: sort_order
+  direction: asc
+searchableColumns:
+  - name
+  - code
+actions:
+  - label: New Language
+    modalRoute: noerd.setup-language.detail
+columns:
+  - field: code
+    label: Code
+  - field: name
+    label: Name
+  - field: is_active
+    label: Active
+    type: bool
+  - field: is_default
+    label: Default
+    type: bool
+  - field: sort_order
+    label: Sort Order
+  - field: action
+    actions:
+      - label: Edit
+        heroicon: pencil-square
+        modalRoute: noerd.setup-language.detail

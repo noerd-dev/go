@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../../resources/schemas/resource.schema.json
+plural: setup_languages
+label: language
+model: Noerd\Models\SetupLanguage
+screens:
+  list: 'noerd::setup-languages-list'
+  detail: 'noerd::setup-language-detail'
+fields:
+  code:
+    type: string
+    required: true
+    searchable: true
+    sortable: true
+    description: 'A language tag such as "de" or "en-GB", unique per tenant.'
+    max: 5
+  name:
+    type: string
+    required: true
+    searchable: true
+    sortable: true
+    max: 255
+  is_active:
+    type: boolean
+    sortable: true
+  is_default:
+    type: boolean
+    sortable: true
+  sort_order:
+    type: integer
+    nullable: true
+    sortable: true
+php:
+  logic: Noerd\Resources\Core\SetupLanguageResource

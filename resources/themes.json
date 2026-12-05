@@ -1,0 +1,86 @@
+{
+    "compact": {
+        "config": "label: Compact\ngridClasses: 'pt-1 gap-x-6 gap-y-1.5'\nfullWidthRows: false\nnumbersRows: false\nspacerClass: h-7\ncontrolClasses: 'block h-7 w-full appearance-none rounded-sm border border-zinc-200 bg-white py-1 ps-2 pe-2 text-base sm:text-sm text-zinc-700 placeholder-zinc-400 focus:ring-1 focus:ring-brand-border focus:outline-none disabled:text-zinc-500 disabled:bg-zinc-50'\ncontrolSize: sm\nbuttonClasses: 'h-7 px-2.5 py-1 text-xs'\ntableClasses: 'table w-full'\nheadCellClasses: 'pr-2 pb-1 text-xs'\ncellClasses: 'pr-2 pt-1 align-middle'\nrowClasses: w-full\nsectionPadding: py-3\ntotalsPadding: pt-2\n",
+        "elements": [
+            "button",
+            "email",
+            "input",
+            "input-currency",
+            "input-select",
+            "input-textarea",
+            "phone",
+            "picklist",
+            "polymorphic-relation-field",
+            "relation-field",
+            "setup-collection-select",
+            "translatable-text",
+            "translatable-textarea"
+        ]
+    },
+    "default": {
+        "config": "label: Default\ngridClasses: 'pt-4 gap-6'\nfullWidthRows: false\nnumbersRows: false\nspacerClass: h-16\ncontrolClasses: 'w-full border rounded-lg block appearance-none text-base sm:text-sm py-2 h-10 leading-[1.375rem] ps-3 pe-3 bg-white text-zinc-700 placeholder-zinc-400 shadow-xs border-zinc-200 border-b-zinc-300/80 focus:outline-none focus:ring-2 focus:ring-brand-border focus:ring-offset-2 disabled:text-zinc-500 disabled:bg-zinc-50 disabled:shadow-none'\ncontrolSize: md\ntableClasses: 'table table-sm w-full'\nheadCellClasses: 'pr-3 pb-1'\ncellClasses: 'pr-3 pt-2 align-middle'\nrowClasses: w-full\nsectionPadding: py-8\ntotalsPadding: pt-6\n",
+        "elements": [
+            "belongs-to-many",
+            "button",
+            "checkbox",
+            "color-hex",
+            "email",
+            "file",
+            "icon",
+            "image",
+            "input",
+            "input-currency",
+            "input-select",
+            "input-textarea",
+            "phone",
+            "picklist",
+            "polymorphic-relation-field",
+            "relation-field",
+            "rich-text",
+            "setup-collection-select",
+            "spacer",
+            "translatable-rich-text",
+            "translatable-text",
+            "translatable-textarea"
+        ]
+    },
+    "display": {
+        "config": "label: Display\nhidden: true\ntextOnly: true\ngridClasses: 'gap-x-4 gap-y-1'\n",
+        "elements": [
+            "checkbox",
+            "email",
+            "input",
+            "input-currency",
+            "input-select",
+            "input-textarea",
+            "phone",
+            "picklist",
+            "polymorphic-relation-field",
+            "relation-field",
+            "setup-collection-select"
+        ]
+    },
+    "numbered": {
+        "config": "label: Numbered\ngridClasses: 'pt-1 gap-y-1'\nfullWidthRows: true\nnumbersRows: true\nspacerClass: h-12\ncontrolClasses: 'block h-9 w-full appearance-none rounded-none border border-zinc-400 bg-white py-1.5 ps-2 pe-2 text-base sm:text-sm text-zinc-700 placeholder-zinc-400 focus:border-dotted focus:border-zinc-600 focus:ring-0 focus:outline-none disabled:text-zinc-500'\ncontrolSize: md\nbuttonClasses: 'h-9 px-4 py-1.5 text-sm rounded-none'\ntableClasses: 'table w-full border-separate border-spacing-y-1'\nheadCellClasses: 'px-1 pb-1'\ncellClasses: 'px-1 py-1 align-middle'\nrowClasses: 'w-full bg-zinc-100'\nsectionPadding: py-3\ntotalsPadding: pt-2\n",
+        "elements": [
+            "button",
+            "checkbox",
+            "input",
+            "input-currency",
+            "input-select",
+            "input-textarea",
+            "picklist",
+            "polymorphic-relation-field",
+            "relation-field",
+            "setup-collection-select",
+            "translatable-text",
+            "translatable-textarea"
+        ]
+    },
+    "settings": {
+        "config": "label: Settings\nhidden: true\ngridClasses: 'pt-4 gap-y-5'\nfullWidthRows: true\nnumbersRows: false\n",
+        "elements": [
+            "checkbox"
+        ]
+    }
+}

@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../resources/schemas/resource.schema.json
+plural: setup_collection_entries
+label: 'setup collection entry'
+model: Noerd\Models\SetupCollectionEntry
+screens:
+  list: 'noerd::setup-collections-list'
+eagerLoads:
+  - collection
+fields:
+  collection:
+    type: string
+    required: true
+    createOnly: true
+    filterable: true
+    description: 'The key of the collection definition, e.g. units.'
+    max: 255
+  sort:
+    type: integer
+    nullable: true
+    sortable: true
+  data:
+    type: map
+    nullable: true
+    description: 'The values of the fields the collection definition declares.'
+  updated_at:
+    type: datetime
+    readOnly: true
+    sortable: true
+php:
+  logic: Noerd\Resources\Core\SetupCollectionEntryResource

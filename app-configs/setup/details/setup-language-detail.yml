@@ -1,0 +1,25 @@
+title: Language
+fields:
+  - name: code
+    label: Code
+    type: text
+    colspan: 3
+    required: true
+  - name: name
+    label: Name
+    type: text
+    colspan: 6
+    required: true
+  - name: sort_order
+    label: Sort Order
+    type: number
+    colspan: 3
+  - name: is_active
+    label: Active
+    type: checkbox
+    default: true
+    colspan: 6
+  - name: is_default
+    label: Default
+    type: checkbox
+    colspan: 6

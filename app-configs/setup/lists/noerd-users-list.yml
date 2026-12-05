@@ -1,0 +1,29 @@
+title: Users
+defaultSort:
+  field: name
+  direction: asc
+searchableColumns:
+  - name
+  - email
+actions:
+  - label: Add User
+    modalRoute: noerd.user.detail
+disableSearch: false
+description: ''
+columns:
+  - field: email
+    label: Email
+  - field: name
+    label: Name
+  - field: profile_for_tenant
+    label: Profile
+    type: badgeWithText
+  - field: latestLogin.created_at
+    label: Last Login
+    type: datetime
+  - field: action
+    actions:
+      - label: Login as user
+        heroicon: user
+        action: loginAsUser
+        confirm: Do you really want to log in as this user?
